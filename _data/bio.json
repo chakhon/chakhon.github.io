@@ -56,6 +56,7 @@
         "HTML",
         "CSS",
         "XML",
+        "SQL",
         "JSON",
         "Python",
         "Underscore.js",
@@ -97,7 +98,7 @@
       "position": "Paraprofessional Tutor",
       "website": "https://www.mckinley.k12.hi.us/",
       "startDate": "2020-08-24",
-      "endDate": "Present",
+      "endDate": "2021-05-28",
       "summary": "Online Tutor during the COVID-19 Pandemic",
       "highlights": [
         "Manage and schedule students for online tutoring",
@@ -110,6 +111,33 @@
       "website": "https://gyotakuhawaii.com/",
       "startDate": "2019-03-19",
       "endDate": "Present",
+      "summary": "Maintain cleanliness in the restaurant",
+      "highlights": [
+        "Clear tables of dishware and napkins after meals, and return them to the kitchen",
+        "Keep floors and chairs near dining tables clean by sweeping and mopping",
+        "Maintain appropriate stock levels of glassware, silverware, and dishware",
+        "Prepare tea, and ice water for customers"
+      ]
+    }
+  ],
+      {
+      "company": "Noi Thai Cuisine",
+      "position": "Busser",
+      "startDate": "2018-08-01",
+      "endDate": "2018-12-01",
+      "summary": "Maintain cleanliness in the restaurant",
+      "highlights": [
+        "Clear tables of dishware and napkins after meals, and return them to the kitchen",
+        "Keep floors and chairs near dining tables clean by sweeping and mopping",
+        "Maintain appropriate stock levels of glassware, silverware, and dishware",
+      ]
+    }
+  ],
+    {
+      "company": "Beijing Restaurant",
+      "position": "Busser",
+      "startDate": "2016-04-01",
+      "endDate": "2018-08-01",
       "summary": "Maintain cleanliness in the restaurant",
       "highlights": [
         "Clear tables of dishware and napkins after meals, and return them to the kitchen",

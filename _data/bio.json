@@ -118,9 +118,8 @@
         "Maintain appropriate stock levels of glassware, silverware, and dishware",
         "Prepare tea, and ice water for customers"
       ]
-    }
-  ],
-      {
+    },
+    {
       "company": "Noi Thai Cuisine",
       "position": "Busser",
       "startDate": "2018-08-01",
@@ -131,8 +130,7 @@
         "Keep floors and chairs near dining tables clean by sweeping and mopping",
         "Maintain appropriate stock levels of glassware, silverware, and dishware",
       ]
-    }
-  ],
+    },
     {
       "company": "Beijing Restaurant",
       "position": "Busser",

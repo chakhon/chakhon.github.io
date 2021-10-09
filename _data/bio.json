@@ -94,6 +94,19 @@
   ],
   "work": [
     {
+      "company": "University of Hawaii Groupings Project",
+      "position": "Web App Developer",
+      "website": "https://spaces.at.internet2.edu/display/Grouper/University+of+Hawaii+Grouper+Project+Page",
+      "startDate": "2021-06-27",
+      "endDate": "Present",
+      "summary": "Worked on the devlopement of the Groupings Project",
+      "highlights": [
+        "Learing to devlope web app using Maven Spring boot",
+        "Collavrating with team to timprove project",
+        "Identifying and fixing bugs"
+      ]
+    },
+    {
       "company": "President William McKinley High School",
       "position": "Paraprofessional Tutor",
       "website": "https://www.mckinley.k12.hi.us/",
@@ -110,7 +123,7 @@
       "position": "Busser",
       "website": "https://gyotakuhawaii.com/",
       "startDate": "2019-03-19",
-      "endDate": "Present",
+      "endDate": "2021-08-25",
       "summary": "Maintain cleanliness in the restaurant",
       "highlights": [
         "Clear tables of dishware and napkins after meals, and return them to the kitchen",

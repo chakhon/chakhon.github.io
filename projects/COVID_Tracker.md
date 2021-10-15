@@ -35,14 +35,14 @@ infomation.
 
 ## What I Learned
 
-- Simple UI
+# Simple UI
 One of the goal we had in the begining of the project is to simplfiy the UI. The reason we wanted to do so is to improve
 the user experience and advoid confusion. It is the reason why we made our site automatically create a new entry on a new day
 and the button to check in also updates the status for that day. This simple design prevents also the user from spaming the
 system. So, while the a Simple UI takes more time to design and program, it also allows the user to navigate and use the site
 with less effort and protect users from unintented behaviors.
 
-- Procrastination
+# Procrastination
 This is the third big Meteor React project that I've worked on, after ICS 314 and 414 we are far from new to Meteor React.
 So I suppose me and my team got too comfortable and we procrastinated on this project. While we were able to finish this
 project there are alot of places that needed more polish. Even though the lack of polish these places does not make a huge

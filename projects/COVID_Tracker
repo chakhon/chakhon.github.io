@@ -15,8 +15,7 @@ labels:
   - Intellij
   - GitHub
   - MangoDB
-summary: This is the first project for our ICS 491 which help us to prepare hackathons. This application aims to identify 
-COVID patients and to warn them away from crowds.
+summary: This is the first project for our ICS 491 which help us to prepare hackathons. This application aims to identify COVID patients and to warn them away from crowds.
 ---
 
 ## Overview

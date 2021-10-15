@@ -53,3 +53,4 @@ impact to the user experience, a it definitely makes the application feels cheap
 
 
 Source: <a href="https://github.com/Lam-Tech/covid-tracker"><i class="large github icon"></i></a>
+Deployed STit <a href="https://lamtech-covid.meteorapp.com/#/"></a>

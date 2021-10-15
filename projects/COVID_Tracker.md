@@ -1,7 +1,7 @@
 ---
 layout: project
 type: project
-image: images/corona.jpg
+image: images/CT.svg
 title: COVID Tracker
 permalink: projects/covid_tracker
 # All dates must be YYYY-MM-DD format!
@@ -19,16 +19,19 @@ summary: This is the first project for our ICS 491 which help us to prepare hack
 ---
 
 ## Overview
-
+<img class="ui image" src="{{ site.baseurl }}/images/CT1.png">
 Covid Checker is an application which record each user’s daily health condition. which user are able to create account 
 and login Covid Checker for daily health condition check. The database will be able to record every day’s health condition 
 and to determined if they are safe to attend to school or not. The site is currently deployed in here.
 
 ## My Contributions
+<img class="ui image" src="{{ site.baseurl }}/images/CT2.png">
+<img class="ui image" src="{{ site.baseurl }}/images/CT3.png">
 - Collection of statuses for the user, it is designed so that it creates a new entry when the user logs on and it is a 
 new day.
 - A simple check in button that allows a user to update the status for that day, and that day only. 
 - Function to change the color of "Status:" to red or green based on the status.
+<img class="ui image" src="{{ site.baseurl }}/images/CT4.png">
 - A Upload/Edit Vaccine Card button that allows the user to both upload a new vaccine card or edit existng vaccine card 
 infomation.
 - A way for user to upload and display image of vaccine card.

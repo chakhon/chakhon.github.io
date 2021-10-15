@@ -22,7 +22,7 @@ summary: This is the first project for our ICS 491 which help us to prepare hack
 <img class="ui image" src="{{ site.baseurl }}/images/CT1.png">
 Covid Checker is an application which record each user’s daily health condition. which user are able to create account 
 and login Covid Checker for daily health condition check. The database will be able to record every day’s health condition 
-and to determined if they are safe to attend to school or not. The site is currently deployed in here.
+and to determined if they are safe to attend to school or not.
 
 ## My Contributions
 <img class="ui image" src="{{ site.baseurl }}/images/CT2.png">

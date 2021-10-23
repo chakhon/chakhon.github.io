@@ -7,15 +7,15 @@ permalink: projects/event_finder
 # All dates must be YYYY-MM-DD format!
 date: 2021-10-22
 labels:
-- JavaScript
-- HTML
-- CSS
-- Meteor
-- Semantic UI React
-- Intellij
-- GitHub
-- MangoDB
-  summary: This is the second project for our ICS 491 class, which we used to participate in Meteor Hackathon 2021.
+  - JavaScript
+  - HTML
+  - CSS
+  - Meteor
+  - Semantic UI React
+  - Intellij
+  - GitHub
+  - MangoDB 
+summary: This is the second project for our ICS 491 class, which we used to participate in Meteor Hackathon 2021.
 ---
 
 ## Overview

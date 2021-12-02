@@ -30,7 +30,7 @@ In our project, we mainly focus on two-sides, the public side and the admin side
 ## My Contributions
 - Sighting report form
 - Geolocation of the user when they submit the form
-<img class="ui image" src="{{ site.baseurl }}/images/EF4.png">
+<img class="ui image" src="{{ site.baseurl }}/images/LT4.png">
 - Sending email to alert admin for new sighting
 - Filters to sort the sighting reports
 - General bug fixes and polishes

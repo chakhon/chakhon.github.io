@@ -108,9 +108,9 @@
       "website": "https://spaces.at.internet2.edu/display/Grouper/University+of+Hawaii+Grouper+Project+Page",
       "startDate": "2021-06-27",
       "endDate": "2022-05-13",
-      "summary": "Worked on the development of the Groupings Project",
+      "summary": "Worked on the development of the UH Groupings Project",
       "highlights": [
-        "Learned to develop web app using Maven and Spring boot",
+        "Learned to develop web apps using Maven and Spring boot",
         "Collaborated with team using Git and GitHub",
         "Identified and fixed unintended behaviors, improved project by adding additional features"
       ]

@@ -51,6 +51,7 @@
       "keywords": [
         "C",
         "C++",
+        "C#",
         "Java",
         "Javascript",
         "HTML",
@@ -62,7 +63,14 @@
         "Underscore.js",
         "Meteor",
         "Semantic UI React",
-        "MangoDB"
+        "MangoDB",
+        "Maven",
+        "Spring Boot",
+        "React",
+        "Bootstrap"
+        "Angular",
+        "AngularJS",
+        "Unity"
       ]
     },
     {
@@ -72,6 +80,7 @@
         "Windows 7,10",
         "Ubuntu",
         "GitHub",
+        "Git",
         "Atom",
         "Eclipse",
         "Atom",
@@ -98,12 +107,12 @@
       "position": "Web App Developer",
       "website": "https://spaces.at.internet2.edu/display/Grouper/University+of+Hawaii+Grouper+Project+Page",
       "startDate": "2021-06-27",
-      "endDate": "Present",
-      "summary": "Worked on the devlopement of the Groupings Project",
+      "endDate": "2022-05-13",
+      "summary": "Worked on the development of the Groupings Project",
       "highlights": [
-        "Learing to devlope web app using Maven Spring boot",
-        "Collavrating with team to timprove project",
-        "Identifying and fixing bugs"
+        "Learned to develop web app using Maven and Spring boot",
+        "Collaborated with team using Git and GitHub",
+        "Identified and fixed unintended behaviors, improved project by adding additional features"
       ]
     },
     {

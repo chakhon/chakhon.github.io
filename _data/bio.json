@@ -85,7 +85,10 @@
         "Eclipse",
         "Atom",
         "g++",
-        "Intellij"
+        "Intellij",
+        "RHEL",
+        "LDAP",
+        "MidPoint"
       ]
     }
   ],
@@ -95,13 +98,26 @@
       "area": "Computer Science (expected Spring, 2022)",
       "studyType": "B.S.",
       "startDate": "2018-08-20",
-      "endDate": "Present",
-      "gpa": "",
+      "endDate": "2022-5-24",
+      "gpa": "3.19",
       "courses": [
       ]
     }
   ],
   "work": [
+    {
+      "company": "University of Hawaii IAM",
+      "position": "Identity and Access Management Applications Developer",
+      "website": "https://spaces.at.internet2.edu/display/Grouper/University+of+Hawaii+Grouper+Project+Page",
+      "startDate": "2022-07-11",
+      "summary": "Worked on the development of the UH MidPoint Project",
+      "highlights": [
+        "Worked with Red Hat Enterprise Linux",
+        "Learned to deploy and use MidPoint as an identity management and governance platform",
+        "Set up SSL certificates for secure access",
+        "Integrated LDAP resources into MidPoint"
+      ]
+    },
     {
       "company": "University of Hawaii Groupings Project",
       "position": "Web App Developer",
